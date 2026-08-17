@@ -1,6 +1,6 @@
 # William "Liam" Lokaisingh Portfolio
 
-Personal portfolio for William "Liam" Lokaisingh, a full-stack developer focused on reliable backend systems, polished frontend experiences, test coverage, and practical product delivery.
+Personal portfolio for William "Liam" Lokaisingh, a full-stack developer focused on reliable backend systems, polished frontend experiences, GraphQL/API delivery, test coverage, and practical product delivery.
 
 The site is built as a lightweight static portfolio and deployed with GitHub Pages.
 
@@ -12,8 +12,8 @@ https://llokai.github.io
 
 - Animated hero section with resume-aligned impact metrics
 - Project showcase featuring current full-stack apps, AI tooling, automation, and capstone work
-- Experience timeline for Cloud2 Software, Sheridan College, and HSRA
-- Skills section covering Java, Spring Boot, React, TypeScript, Python, SQL, CI/CD, testing, and cloud platforms
+- Experience timeline for Cloud2 Software, Allymon, Sheridan College, and HSRA
+- Skills section covering Java, Quarkus, Spring Boot, Next.js, React, TypeScript, GraphQL, Python, SQL, CI/CD, testing, AI tooling, and cloud platforms
 - Responsive layout with scroll reveals, hover interactions, animated counters, and mobile navigation
 - Static HTML/CSS/JavaScript deployment compatible with GitHub Pages
 
