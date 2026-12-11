@@ -1,395 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of William Liam Lokaisingh, a full-stack developer building Java, Quarkus, Spring Boot, Next.js, React, GraphQL, SQL, and Python systems.">
-    <title>William "Liam" Lokaisingh | Full-Stack Developer</title>
-    <link rel="stylesheet" href="css/styles.css">
-    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#f5f7fb">
+<meta name="description" content="I'm Liam Lokaisingh, a full-stack developer in Mississauga, Ontario. I build thoughtful websites, custom applications, and tools that make work easier.">
+<meta property="og:title" content="Liam Lokaisingh — Websites & Custom Software"><meta property="og:description" content="Thoughtful interfaces. Dependable software. Explore my work or tell me what you'd like to build."><meta property="og:type" content="website"><meta property="og:url" content="https://llokai.github.io/"><meta property="og:image" content="https://llokai.github.io/images/image0.jpeg">
+<title>Liam Lokaisingh — Full-Stack Developer</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="canonical" href="https://llokai.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/styles.css"><script src="js/script.js" defer></script>
 </head>
 <body>
-    <div class="cursor-glow" aria-hidden="true"></div>
-    <div class="scroll-progress" aria-hidden="true"></div>
-    <div class="site-noise" aria-hidden="true"></div>
-
-    <header class="header">
-        <a href="#home" class="logo" aria-label="Go to home">
-            <span class="logo-mark">WL</span>
-            <span class="logo-text">Liam Lokaisingh</span>
-        </a>
-
-        <button class="menu-toggle" id="menu-icon" aria-label="Open navigation" aria-expanded="false">
-            <i class="bx bx-menu"></i>
-        </button>
-
-        <nav class="navbar" aria-label="Primary navigation">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#experience">Experience</a>
-            <a href="#skills">Skills</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
-
-    <main>
-        <section class="hero section-shell" id="home">
-            <div class="hero-copy reveal">
-                <p class="eyebrow">Full-stack developer / product-minded software engineer</p>
-                <h1>William "Liam" Lokaisingh</h1>
-                <h2>Building dependable systems with a polished frontend edge.</h2>
-                <p class="hero-text">
-                    I work across Java, Quarkus, Spring Boot, Next.js, React, GraphQL, SQL, and Python to ship APIs,
-                    product features, test coverage, and data workflows that make teams faster and software sturdier.
-                </p>
-
-                <div class="hero-actions">
-                    <a href="assets/Resume_WilliamLokaisingh.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                        <i class="bx bx-file"></i>
-                        Resume
-                    </a>
-                    <a href="#projects" class="btn btn-secondary">
-                        <i class="bx bx-cube-alt"></i>
-                        View Work
-                    </a>
-                </div>
-
-                <div class="hero-stats" aria-label="Career impact highlights">
-                    <div class="impact-card">
-                        <span class="impact-kicker">Code quality</span>
-                        <strong data-count="500" data-suffix="+">0</strong>
-                        <span class="impact-label">SonarQube issues resolved</span>
-                    </div>
-                    <div class="impact-card">
-                        <span class="impact-kicker">Coverage</span>
-                        <strong data-count="85" data-suffix="%">0</strong>
-                        <span class="impact-label">test coverage achieved</span>
-                    </div>
-                    <div class="impact-card">
-                        <span class="impact-kicker">Scale</span>
-                        <strong data-count="14" data-suffix="">0</strong>
-                        <span class="impact-label">Java/Quarkus microservices improved</span>
-                    </div>
-                    <div class="impact-card">
-                        <span class="impact-kicker">Testing</span>
-                        <strong data-count="250" data-suffix="+">0</strong>
-                        <span class="impact-label">tests written across Jest, Playwright, and automated suites</span>
-                    </div>
-                    <div class="impact-card">
-                        <span class="impact-kicker">Leadership</span>
-                        <strong>Lead</strong>
-                        <span class="impact-label">frontend work at Cloud2 and Allymon</span>
-                    </div>
-                    <div class="impact-card">
-                        <span class="impact-kicker">Platform reach</span>
-                        <strong data-count="100" data-suffix="+">0</strong>
-                        <span class="impact-label">users across 2 applications</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="hero-visual reveal" data-tilt>
-                <div class="portrait-frame">
-                    <img src="images/image.jpg" alt="Portrait of William Liam Lokaisingh">
-                    <div class="availability-pill">
-                        <span></span>
-                        Open to full-stack roles
-                    </div>
-                </div>
-
-                <div class="terminal-card" aria-label="Developer profile summary">
-                    <div class="terminal-top">
-                        <span></span><span></span><span></span>
-                    </div>
-                    <pre><code>const liam = {
-  focus: ["APIs", "quality", "UX"],
-  stack: ["Quarkus", "Next.js", "GraphQL"],
-  shipped: "Cloud2 + Allymon + FindIT"
-};</code></pre>
-                </div>
-
-                <div class="orbit orbit-one" aria-hidden="true"></div>
-                <div class="orbit orbit-two" aria-hidden="true"></div>
-            </div>
-        </section>
-
-        <section class="about section-shell" id="about">
-            <div class="section-kicker reveal">About</div>
-            <div class="split-layout">
-                <div class="section-heading reveal">
-                    <h2>Practical engineering, clean delivery, and just enough frontend drama.</h2>
-                    <p>
-                        I studied Software Development & Network Engineering at Sheridan College and have hands-on
-                        experience across enterprise microservices, cloud data workflows, and full-stack product delivery.
-                    </p>
-                </div>
-
-                <div class="about-panel reveal">
-                    <p>
-                        My strongest work sits where backend reliability meets product experience: designing APIs,
-                        shaping data models, improving test suites, debugging production issues, and turning technical
-                        requirements into interfaces people can actually use.
-                    </p>
-                    <div class="about-grid">
-                        <article>
-                            <i class="bx bx-code-curly"></i>
-                            <h3>Backend depth</h3>
-                            <p>Java, Quarkus, Spring Boot, REST and GraphQL APIs, SQL, data modelling, and service design.</p>
-                        </article>
-                        <article>
-                            <i class="bx bx-palette"></i>
-                            <h3>Frontend feel</h3>
-                            <p>React, Next.js, TypeScript, Apollo Client, responsive UI, interaction polish, and accessible flows.</p>
-                        </article>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="projects section-shell" id="projects">
-            <div class="section-kicker reveal">Selected Work</div>
-            <div class="section-heading centered reveal">
-                <h2>Projects with real product shape.</h2>
-                <p>Current full-stack apps, AI tooling, production-minded workflows, and automation projects that show APIs, data, UX, testing, and delivery.</p>
-            </div>
-
-            <div class="projects-grid">
-                <article class="project-card featured reveal" data-tilt>
-                    <div class="project-topline">
-                        <span>Best Current Build</span>
-                        <i class="bx bx-book-open"></i>
-                    </div>
-                    <h3>ShelfAware</h3>
-                    <p>
-                        Full-stack reading journal built with Spring Boot and React, featuring JWT auth, Open Library
-                        imports, personal shelves, reviews, PostgreSQL/Flyway persistence, and reading analytics.
-                    </p>
-                    <div class="project-stack">
-                        <span>Spring Boot</span><span>React</span><span>JWT</span><span>PostgreSQL</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/LLOKAI/shelfaware" target="_blank" rel="noopener noreferrer" aria-label="Open ShelfAware GitHub"><i class="bx bxl-github"></i></a>
-                    </div>
-                </article>
-
-                <article class="project-card reveal" data-tilt>
-                    <div class="project-topline">
-                        <span>2nd Place Capstone</span>
-                        <i class="bx bx-map-alt"></i>
-                    </div>
-                    <h3>FindIT - Indoor Navigation Platform</h3>
-                    <p>
-                        Full-stack indoor navigation platform built with Spring Boot, React, SQL, and REST APIs for
-                        real-time navigation, structured location data, and live user interactions.
-                    </p>
-                    <div class="project-stack">
-                        <span>Spring Boot</span><span>React</span><span>SQL</span><span>REST APIs</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://tryfindit.io" target="_blank" rel="noopener noreferrer" aria-label="Open FindIT live site"><i class="bx bx-link-external"></i></a>
-                        <a href="https://github.com/FindIT-Nav" target="_blank" rel="noopener noreferrer" aria-label="Open FindIT GitHub"><i class="bx bxl-github"></i></a>
-                    </div>
-                </article>
-
-                <article class="project-card reveal" data-tilt>
-                    <div class="project-topline">
-                        <span>Local AI Tooling</span>
-                        <i class="bx bx-search-alt"></i>
-                    </div>
-                    <h3>RAG Codebase Assistant</h3>
-                    <p>
-                        Local chatbot that indexes codebases and documentation, then answers engineering questions with
-                        grounded source references using Ollama and Weaviate.
-                    </p>
-                    <div class="project-stack">
-                        <span>Python</span><span>RAG</span><span>Ollama</span><span>Weaviate</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/LLOKAI/rag-codebase-assistant" target="_blank" rel="noopener noreferrer" aria-label="Open RAG Codebase Assistant GitHub"><i class="bx bxl-github"></i></a>
-                    </div>
-                </article>
-
-                <article class="project-card reveal" data-tilt>
-                    <div class="project-topline">
-                        <span>Asset Workflow</span>
-                        <i class="bx bx-cloud-upload"></i>
-                    </div>
-                    <h3>Image Hosting Solution</h3>
-                    <p>
-                        React and Express dashboard for uploading and managing image/audio assets, backed by a GitHub
-                        repository and JSON manifest for repeatable digital asset management.
-                    </p>
-                    <div class="project-stack">
-                        <span>React</span><span>Express</span><span>GitHub API</span><span>JSON</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/LLOKAI/imageHostingSolution" target="_blank" rel="noopener noreferrer" aria-label="Open Image Hosting Solution GitHub"><i class="bx bxl-github"></i></a>
-                    </div>
-                </article>
-
-                <article class="project-card reveal" data-tilt>
-                    <div class="project-topline">
-                        <span>Full-Stack App</span>
-                        <i class="bx bx-briefcase"></i>
-                    </div>
-                    <h3>Job Tracker App</h3>
-                    <p>
-                        End-to-end job application tracker built with React, Express, and PostgreSQL, featuring CRUD
-                        workflows, tag-based filtering, search, and CSV export.
-                    </p>
-                    <div class="project-stack">
-                        <span>React</span><span>Express</span><span>PostgreSQL</span><span>CSV Export</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/LLOKAI/job-tracker-app" target="_blank" rel="noopener noreferrer" aria-label="Open Job Tracker App GitHub"><i class="bx bxl-github"></i></a>
-                    </div>
-                </article>
-
-                <article class="project-card reveal" data-tilt>
-                    <div class="project-topline">
-                        <span>Apps Script Automation</span>
-                        <i class="bx bx-list-check"></i>
-                    </div>
-                    <h3>Google Forms Quiz Builder</h3>
-                    <p>
-                        Automation that turns a Google Sheet of questions into a published Google Forms quiz with
-                        auto-publish, scoring, and ready-to-share student quiz links.
-                    </p>
-                    <div class="project-stack">
-                        <span>JavaScript</span><span>Google Apps Script</span><span>Forms API</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/LLOKAI/google-forms-quiz-builder" target="_blank" rel="noopener noreferrer" aria-label="Open Google Forms Quiz Builder GitHub"><i class="bx bxl-github"></i></a>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <section class="experience section-shell" id="experience">
-            <div class="section-kicker reveal">Experience</div>
-            <div class="section-heading reveal">
-                <h2>Resume highlights, translated into impact.</h2>
-                <p>Recent roles across enterprise software, startup product development, applied research, and campus platform development.</p>
-            </div>
-
-            <div class="timeline">
-                <article class="timeline-item reveal">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">Jul 2024 - Present</span>
-                        <h3>Full-Stack Developer, Cloud2 Software Inc.</h3>
-                        <p>
-                            Improved a Dockerized digital asset management platform with 14 Java/Quarkus microservices by resolving
-                            500+ SonarQube issues, raising automated test coverage from 0% to 85%, and building React/Next.js experiences backed by GraphQL APIs.
-                        </p>
-                    </div>
-                </article>
-
-                <article class="timeline-item reveal">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">Apr 2026 - Jun 2026</span>
-                        <h3>Lead Software Engineer, Allymon</h3>
-                        <p>
-                            Led a three-person team delivering a Canada-focused peer-to-peer lending MVP with Next.js, Express, MySQL, JWT authentication,
-                            role-based workflows, secure document review, and production handoff documentation.
-                        </p>
-                    </div>
-                </article>
-
-                <article class="timeline-item reveal">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">Jan 2026 - Apr 2026</span>
-                        <h3>Full-Stack Developer, Sheridan College</h3>
-                        <p>
-                            Designed and developed a self-hosted digital asset management platform for thousands of image and audio assets,
-                            replacing spreadsheet and JSON workflows with secure administration and configurable metadata.
-                        </p>
-                    </div>
-                </article>
-
-                <article class="timeline-item reveal">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">May 2025 - Jul 2025</span>
-                        <h3>Software Engineering Research Assistant, HSRA</h3>
-                        <p>
-                            Built reusable machine learning and data engineering pipelines for healthcare and mineral exploration research,
-                            including automated ETL workflows over 480,000+ geochemical records and video-based healthcare data processing.
-                        </p>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <section class="skills section-shell" id="skills">
-            <div class="section-kicker reveal">Stack</div>
-            <div class="skills-layout">
-                <div class="section-heading reveal">
-                    <h2>A toolkit built for full-stack delivery.</h2>
-                    <p>Languages, frameworks, platforms, practices, and tools pulled directly from the resume.</p>
-                </div>
-
-                <div class="skills-board reveal">
-                    <div class="skill-marquee" aria-hidden="true">
-                        <div>
-                            <img src="images/java.png" alt="">
-                            <img src="images/springboot.png" alt="">
-                            <img src="images/typescript.png" alt="">
-                            <img src="images/javascript.png" alt="">
-                            <img src="images/angular.png" alt="">
-                            <img src="images/csharp.png" alt="">
-                        </div>
-                        <div>
-                            <img src="images/java.png" alt="">
-                            <img src="images/springboot.png" alt="">
-                            <img src="images/typescript.png" alt="">
-                            <img src="images/javascript.png" alt="">
-                            <img src="images/angular.png" alt="">
-                            <img src="images/csharp.png" alt="">
-                        </div>
-                    </div>
-
-                    <div class="skill-tags">
-                        <span>Java</span><span>Quarkus</span><span>Spring Boot</span><span>TypeScript</span>
-                        <span>React</span><span>Next.js</span><span>Apollo Client</span><span>GraphQL</span>
-                        <span>Python</span><span>REST APIs</span><span>SQL</span><span>MongoDB</span>
-                        <span>PostgreSQL</span><span>Redis</span><span>OpenSearch</span><span>Docker</span>
-                        <span>Jenkins</span><span>Terraform</span><span>SonarQube</span><span>CI/CD</span>
-                        <span>Jest</span><span>Playwright</span><span>AWS</span><span>Azure</span>
-                        <span>Codex</span><span>MCP</span><span>Agile/Scrum</span><span>Code Reviews</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="contact section-shell" id="contact">
-            <div class="contact-panel reveal">
-                <p class="eyebrow">Let's build something solid</p>
-                <h2>Open to full-stack, backend, and software engineering opportunities.</h2>
-                <p>
-                    The fastest way to reach me is email, but I am also around on LinkedIn and GitHub.
-                </p>
-                <div class="contact-actions">
-                    <a href="mailto:liam@lokaisingh.com" class="btn btn-primary"><i class="bx bx-envelope"></i>Email</a>
-                    <a href="tel:+16475284198" class="btn btn-secondary"><i class="bx bx-phone"></i>Call</a>
-                    <a href="https://www.linkedin.com/in/william-lokaisingh/" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="LinkedIn profile"><i class="bx bxl-linkedin"></i></a>
-                    <a href="https://github.com/LLOKAI" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="GitHub profile"><i class="bx bxl-github"></i></a>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <p>&copy; William "Liam" Lokaisingh</p>
-        <a href="#home">Back to top</a>
-    </footer>
-
-    <script src="js/script.js"></script>
-</body>
-</html>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="header shell"><a class="brand" href="#home" aria-label="Liam Lokaisingh home"><span class="brand-mark" aria-hidden="true"><img src="images/image0.jpeg" alt=""></span><span>Liam Lokaisingh</span></a><nav id="navigation" class="navigation" aria-label="Main navigation"><a href="#projects">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact" class="nav-contact">Let’s talk</a></nav><div class="theme-controls"><span class="theme-prompt">YUCK light mode, save me<svg viewBox="0 0 64 24" aria-hidden="true"><path d="M2 12 H58 M48 3 L58 12 L48 21"/></svg></span><button class="theme-toggle" type="button" aria-label="Switch to dark mode"><span aria-hidden="true">☾</span></button></div><button class="menu-toggle" aria-controls="navigation" aria-expanded="false">Menu <span aria-hidden="true">☰</span></button></header>
+<main id="main">
+<section id="home" class="hero shell" aria-labelledby="hero-title">
+<div class="hero-copy"><p class="eyebrow"><span class="short-rule" aria-hidden="true"></span>Developer. Builder. Curious by default.</p><h1 id="hero-title">Hi, I’m <span class="name">Liam<span class="period">.</span></span><br>I make ideas<br>work on the web.</h1><p class="hero-description">I’m a full-stack developer who cares about how things look, how they work, and the people using them. From a business’s first website to the application behind it, I connect the dots.</p><div class="actions"><a class="button primary" href="#projects">Explore my work</a><a class="button secondary" href="#contact">Have a project in mind?</a></div><div class="hero-note"><span class="location-icon" aria-hidden="true">⌖</span>Based in Mississauga, Ontario <span class="note-divider" aria-hidden="true">/</span>Open to project inquiries</div></div>
+<figure class="hero-portrait"><div class="portrait-mat"><img src="images/image0.jpeg" alt="Liam Lokaisingh smiling in a blue suit" width="1215" height="1215" fetchpriority="high"><span class="portrait-sticker" aria-hidden="true"><span class="sticker-copy">Ideas<br>to real<br><strong>things.</strong></span></span></div><figcaption><span>William “Liam” Lokaisingh</span><span>Full-stack developer</span></figcaption></figure>
+</section>
+<div class="intro-strip"><div class="shell"><p>Good software starts with understanding the problem.</p><span>Frontend craft <b aria-hidden="true">+</b> Backend depth <b aria-hidden="true">+</b> Clear communication</span></div></div>
+<section id="projects" class="work section shell" aria-labelledby="work-title">
+<div class="section-top"><div><p class="eyebrow">Selected work</p><h2 id="work-title">A few things I’ve<br><span class="serif-word">put into the world.</span></h2></div><p>A mix of personal builds, developer tools, and practical applications. Public code, real problems, plenty of curiosity.</p></div>
+<div class="featured-projects">
+<article class="project-feature"><a class="project-art repo-art" href="https://github.com/LLOKAI/repoverse" target="_blank" rel="noopener noreferrer" aria-label="Explore RepoVerse source on GitHub (opens in a new tab)"><span class="art-label">REPOVERSE / DEVELOPER TOOLING</span><svg class="repo-orbit" viewBox="0 0 600 310" aria-hidden="true"><g class="orbit-lines"><ellipse cx="300" cy="155" rx="210" ry="100"/><ellipse cx="300" cy="155" rx="142" ry="66"/><path d="M90 155 H510 M300 55 V255"/></g><g class="orbit-connect"><path d="M300 155 L138 91 M300 155 L465 211 M300 155 L376 66 M300 155 L214 244"/></g><circle cx="300" cy="155" r="38" class="orbit-core"/><text x="300" y="162" text-anchor="middle">&lt;/&gt;</text><g class="orbit-nodes"><circle cx="138" cy="91" r="14"/><circle cx="465" cy="211" r="20"/><circle cx="376" cy="66" r="10"/><circle cx="214" cy="244" r="12"/><circle cx="95" cy="176" r="6"/><circle cx="435" cy="104" r="7"/></g><g class="orbit-labels"><text x="102" y="63">contributors</text><text x="433" y="251">pull requests</text><text x="357" y="42">commits</text></g></svg><span class="art-caption">A different perspective on your codebase.</span></a><div class="project-heading"><h3><a href="https://github.com/LLOKAI/repoverse" target="_blank" rel="noopener noreferrer">RepoVerse</a></h3><span class="project-kind">Interactive prototype</span></div><p>A mission-control view of GitHub activity. Explore repositories and contributors in an orbital interface, with public API data alongside clearly identified demo signals.</p><div class="project-bottom"><ul class="tags" aria-label="RepoVerse technologies"><li>JavaScript</li><li>GitHub API</li><li>Data visualization</li></ul><a class="text-link" href="https://github.com/LLOKAI/repoverse" target="_blank" rel="noopener noreferrer" aria-label="RepoVerse source on GitHub">Source code</a></div></article>
+<article class="project-feature"><a class="project-art shelf-art" href="https://github.com/LLOKAI/shelfaware" target="_blank" rel="noopener noreferrer" aria-label="Explore ShelfAware source on GitHub (opens in a new tab)"><span class="art-label">SHELFAWARE / READING JOURNAL</span><div class="book-composition" aria-hidden="true"><div class="book book-back"><span>ONE MORE<br>CHAPTER.</span></div><div class="book book-front"><span class="book-small">Your next chapter</span><span class="book-star">✳</span><strong>Shelf<br>Aware</strong><span class="book-small">Discover. Track. Reflect.</span></div><div class="book-line"></div></div><span class="art-caption">For the books you read. And the ones you will.</span></a><div class="project-heading"><h3><a href="https://github.com/LLOKAI/shelfaware" target="_blank" rel="noopener noreferrer">ShelfAware</a></h3><span class="project-kind">Full-stack application</span></div><p>A reading journal that connects discovery with daily progress. Import books from Open Library, organize shelves, log reading sessions, and follow goals and insights.</p><div class="project-bottom"><ul class="tags" aria-label="ShelfAware technologies"><li>Spring Boot</li><li>React / TypeScript</li><li>PostgreSQL</li></ul><a class="text-link" href="https://github.com/LLOKAI/shelfaware" target="_blank" rel="noopener noreferrer" aria-label="ShelfAware source on GitHub">Source code</a></div></article>
+</div>
+<div class="more-work">
+<article class="project-row"><div class="project-symbol asset-symbol" aria-hidden="true">▧</div><div><span class="row-category">Asset management</span><h3><a href="https://github.com/LLOKAI/imageHostingSolution" target="_blank" rel="noopener noreferrer">RepoAssets</a></h3><p>A self-hostable dashboard for image and audio libraries, with configurable metadata, search, and a GitHub-backed file store.</p><ul class="tags"><li>React</li><li>TypeScript</li><li>Express</li><li>Octokit</li></ul></div><a class="text-link" href="https://github.com/LLOKAI/imageHostingSolution" target="_blank" rel="noopener noreferrer" aria-label="RepoAssets source on GitHub">View repository</a></article>
+<article class="project-row"><div class="project-symbol job-symbol" aria-hidden="true">▤</div><div><span class="row-category">Personal productivity</span><h3><a href="https://github.com/LLOKAI/job-tracker-app" target="_blank" rel="noopener noreferrer">Job Tracker</a></h3><p>Keep applications, notes, and status changes in one place, with search and analytics that show how the job hunt is progressing.</p><ul class="tags"><li>React</li><li>Express</li><li>Prisma</li><li>PostgreSQL</li></ul></div><a class="text-link" href="https://github.com/LLOKAI/job-tracker-app" target="_blank" rel="noopener noreferrer" aria-label="Job Tracker source on GitHub">View repository</a></article>
+</div><a class="button secondary all-repos" href="https://github.com/LLOKAI?tab=repositories" target="_blank" rel="noopener noreferrer">More on GitHub</a>
+</section>
+<section id="services" class="services section" aria-labelledby="services-title"><div class="shell"><div class="section-top"><div><p class="eyebrow">Freelance · Project services</p><h2 id="services-title">Your idea.<br><span class="serif-word">My next challenge.</span></h2></div><p>Have a business to put online, a product to launch, or a workflow that needs a better way? I can help turn it into something people can use.</p></div><div class="services-grid">
+<article><div class="service-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="5" y="8" width="38" height="30" rx="3"/><path d="M5 17 H43 M12 12 H13 M17 12 H18 M12 25 H24 M12 31 H34"/></svg></div><h3>Websites with personality.</h3><p>A home for your business that feels like you, works on phones, and makes the next step clear.</p><ul><li>Business websites & landing pages</li><li>Portfolio refreshes & redesigns</li><li>Responsive layouts & search basics</li></ul><a class="text-link" href="mailto:liam@lokaisingh.com?subject=Website%20project%20inquiry">Let’s talk websites</a></article>
+<article><div class="service-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="5" y="6" width="17" height="16" rx="3"/><rect x="27" y="6" width="16" height="36" rx="3"/><rect x="5" y="27" width="17" height="15" rx="3"/></svg></div><h3>Software that fits.</h3><p>Custom applications built around the way you work, from the first screen to the data behind it.</p><ul><li>Dashboards & internal tools</li><li>Full-stack apps & MVPs</li><li>APIs, databases & integrations</li></ul><a class="text-link" href="mailto:liam@lokaisingh.com?subject=Custom%20application%20inquiry">Let’s talk applications</a></article>
+<article><div class="service-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M27 4 L10 27 H23 L20 44 L38 20 H25 Z"/></svg></div><h3>Less repetitive work.</h3><p>Connect the tools you already use and take the manual steps out of everyday tasks.</p><ul><li>Spreadsheet & form automation</li><li>Data imports & processing</li><li>Asset & content workflows</li></ul><a class="text-link" href="mailto:liam@lokaisingh.com?subject=Automation%20project%20inquiry">Let’s talk automation</a></article>
+</div><div class="process"><h3>From “what if” to “it works.”</h3><p><strong>Talk it through.</strong> We start with your goals, audience, and constraints.</p><p><strong>Make a plan.</strong> Agree on the scope and priorities before building.</p><p><strong>Build it together.</strong> Review progress, refine the details, and hand it over clearly.</p></div></div></section>
+<section id="about" class="about section shell" aria-labelledby="about-title"><div class="about-intro"><div><p class="eyebrow">Full-time · Experience & background</p><h2 id="about-title">A builder at heart.<br><span class="serif-word">An engineer in practice.</span></h2></div><div class="about-copy"><p>I go by Liam. I’m based in Mississauga and studied Software Development & Network Engineering at Sheridan College. I like taking a messy problem, asking the right questions, and turning it into something clear and useful.</p><p>My work spans enterprise platforms, startup products, educational tools, and research pipelines. I’m as interested in the details of an API as I am in how a page feels to use.</p><div class="about-links"><a class="text-link" href="assets/Resume_WilliamLokaisingh.pdf" download>Download resume (.pdf)</a><a class="text-link" href="https://www.linkedin.com/in/william-lokaisingh/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></div></div>
+<div class="experience-layout"><h3>Where I’ve been building</h3><div class="experience-list">
+<article><div class="experience-meta"><h4>Cloud2 Software</h4><span>Jul 2024 – Present</span></div><p class="role">Full-Stack Developer · Co-op to full time</p><p>Led React/Next.js frontend work and connected product experiences to GraphQL APIs. Improved quality across 14 Java/Quarkus microservices, resolving 500+ SonarQube issues and raising automated test coverage from 0% to 85%.</p></article>
+<article><div class="experience-meta"><h4>Allymon</h4><span>Apr – Jun 2026</span></div><p class="role">Lead Software Engineer · Internship</p><p>Led a three-person team building a peer-to-peer lending MVP. Recovered an abandoned codebase and delivered role-based workflows, document review, and technical handoff documentation.</p></article>
+<article><div class="experience-meta"><h4>Sheridan College</h4><span>Jan – Apr 2026</span></div><p class="role">Full-Stack Developer · Co-op</p><p>Built a self-hosted platform for thousands of image and audio assets, replacing manual spreadsheet workflows with configurable metadata and secure administration across two applications.</p></article>
+<article><div class="experience-meta"><h4>Healthcare Systems Research & Analysis</h4><span>May – Jul 2025</span></div><p class="role">Software Engineering Research Assistant · Co-op</p><p>Built reusable machine learning and data pipelines for healthcare and mineral exploration, including automated processing for more than 480,000 geochemical records.</p></article>
+</div></div><aside class="capstone-note"><span class="capstone-icon" aria-hidden="true">↗</span><div><p class="eyebrow">A team effort I’m proud of</p><h3>FindIT · 2nd place among 50 capstone teams</h3><p>Built an indoor navigation platform with a four-person team, including an interactive map editor, blueprint management, and route creation using Spring Boot, React, and MySQL.</p></div></aside>
+<div class="toolkit"><h3>Tools I reach for</h3><div><p><strong>Interfaces</strong><span>React · Next.js · TypeScript · Apollo Client</span></p><p><strong>Behind the scenes</strong><span>Java · Quarkus · Spring Boot · Express · Python · REST · GraphQL</span></p><p><strong>Data & delivery</strong><span>PostgreSQL · MySQL · MongoDB · Docker · AWS · Azure · CI/CD</span></p><p><strong>Quality</strong><span>Jest · Playwright · SonarQube · Code reviews · Technical documentation</span></p></div></div></section>
+<section id="contact" class="contact section" aria-labelledby="contact-title"><div class="shell contact-inner"><div><p class="eyebrow">A good place to start</p><h2 id="contact-title">What are you<br><span class="serif-word">thinking of building?</span></h2><p>A website, a custom app, or an idea you’re still figuring out. Tell me a little about it and we’ll take it from there.</p><a class="email-link" href="mailto:liam@lokaisingh.com">liam@lokaisingh.com</a><div class="contact-links"><a href="https://www.linkedin.com/in/william-lokaisingh/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/LLOKAI" target="_blank" rel="noopener noreferrer">GitHub</a><a href="assets/Resume_WilliamLokaisingh.pdf" download>Resume (.pdf)</a></div></div><aside class="contact-note"><h3>A few helpful details</h3><p><span class="question-number">1</span> What do you need built?</p><p><span class="question-number">2</span> Who will be using it?</p><p><span class="question-number">3</span> Do you have a timeline in mind?</p><p class="small-note">Hiring for a development role?<br>I’d be happy to hear from you, too.</p><a class="button primary" href="mailto:liam@lokaisingh.com?subject=Let%E2%80%99s%20build%20something">Start a conversation</a></aside></div></section>
+</main><footer class="footer shell"><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true"><img src="images/image0.jpeg" alt=""></span><span>Built with care, by Liam.</span></a><p>© <span id="year">2026</span> William “Liam” Lokaisingh</p><a class="text-link" href="#home">Back to top</a></footer>
+</body></html>
