@@ -665,18 +665,33 @@ html[data-theme="dark"] .theme-prompt {
 }
 
 .allymon-art {
+    grid-template-rows: 1fr auto;
+    padding-top: 6.4rem;
     background: var(--inverse);
     color: var(--on-inverse);
 }
 
 .allymon-dashboard {
-    width: min(76%, 44rem);
+    width: min(68%, 40rem);
     padding: 2.4rem;
     border: 1px solid rgba(255, 255, 255, 0.22);
     border-radius: 1.8rem;
     background: rgba(255, 255, 255, 0.075);
     box-shadow: 0 1.8rem 4.8rem rgba(0, 0, 0, 0.24);
     transform: rotate(-1deg);
+}
+
+.allymon-art .art-caption {
+    position: static;
+    width: min(68%, 40rem);
+    max-width: none;
+    margin: 0 auto 2.2rem;
+    padding-top: 1.6rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+    color: #cbc8c1;
+    font-size: 1.15rem;
+    line-height: 1.45;
+    text-align: left;
 }
 
 .allymon-logo {
@@ -1806,6 +1821,24 @@ html[data-theme="dark"] .tags li {
 
     .project-wide .project-art {
         min-height: 28rem;
+    }
+
+    .allymon-art {
+        grid-template-rows: auto auto;
+        gap: 1.2rem;
+        padding-block: 5.4rem 2.2rem;
+    }
+
+    .allymon-dashboard {
+        width: calc(100% - 6.4rem);
+        padding: 1.6rem;
+    }
+
+    .allymon-art .art-caption {
+        width: calc(100% - 6.4rem);
+        margin: 0 auto;
+        padding-top: 1.2rem;
+        font-size: 1.05rem;
     }
 
     .template-preview {
