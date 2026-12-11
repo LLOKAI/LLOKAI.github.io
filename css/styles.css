@@ -433,6 +433,7 @@ html[data-theme="dark"] .theme-prompt {
     height: auto;
     aspect-ratio: 1;
     object-fit: cover;
+    object-position: 50% 40%;
     filter: saturate(0.94) contrast(1.04);
 }
 
