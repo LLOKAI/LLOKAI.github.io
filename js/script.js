@@ -105,7 +105,7 @@ if (year) year.textContent = String(new Date().getFullYear());
 
 const revealTargets = document.querySelectorAll(
     ".section-top, .featured-projects, .project-row, .services-grid article, " +
-    ".experience-list article, .toolkit, .contact-inner"
+    ".experience-list article, .toolkit, .contact-inner, .template-card"
 );
 
 const reveal = (target) => {
