@@ -8,6 +8,7 @@ const navigation = document.querySelector("#navigation");
 const navLinks = [...document.querySelectorAll(".navigation a")];
 const year = document.querySelector("#year");
 const themeToggle = document.querySelector(".theme-toggle");
+const themePrompt = document.querySelector(".theme-prompt");
 
 const setTheme = (theme) => {
     const isDark = theme === "dark";
@@ -92,11 +93,13 @@ const updateActiveLink = () => {
 window.addEventListener("scroll", () => {
     queueProgress();
     updateActiveLink();
+    themePrompt?.classList.toggle("prompt-hidden", window.scrollY > 80);
 }, { passive: true });
 
 window.addEventListener("resize", queueProgress);
 queueProgress();
 updateActiveLink();
+themePrompt?.classList.toggle("prompt-hidden", window.scrollY > 80);
 
 if (year) year.textContent = String(new Date().getFullYear());
 
