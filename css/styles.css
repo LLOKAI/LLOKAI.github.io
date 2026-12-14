@@ -106,7 +106,7 @@ svg {
 }
 
 .shell {
-    width: min(118rem, calc(100% - 4rem));
+    width: min(1180px, calc(100% - 4rem));
     margin-inline: auto;
 }
 
@@ -132,7 +132,7 @@ svg {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    width: min(118rem, calc(100% - 4rem));
+    width: min(1180px, calc(100% - 4rem));
     padding: 1.2rem 1.4rem;
     border: 1px solid rgba(21, 21, 21, 0.12);
     border-radius: 999px;
@@ -183,6 +183,41 @@ html[data-theme="dark"] .header {
     display: flex;
     align-items: center;
     gap: 0.5rem;
+    margin-left: auto;
+    margin-right: 1.6rem;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+}
+
+#home {
+    order: 0;
+}
+
+main > .intro-strip {
+    order: 1;
+}
+
+#services {
+    order: 2;
+}
+
+#projects {
+    order: 3;
+}
+
+#website-examples {
+    order: 4;
+}
+
+#about {
+    order: 5;
+}
+
+#contact {
+    order: 6;
 }
 
 .navigation a {
@@ -525,7 +560,7 @@ html[data-theme="dark"] .theme-prompt {
     max-width: 14ch;
     margin-top: 1.8rem;
     font-family: "Manrope", Arial, sans-serif;
-    font-size: clamp(3.6rem, 4.8vw, 5.2rem);
+    font-size: clamp(3.6rem, 4.8vw, 4.6rem);
     font-weight: 800;
     line-height: 0.98;
     letter-spacing: -0.055em;
@@ -827,7 +862,7 @@ html[data-theme="dark"] .theme-prompt {
 
 .project-heading h3 {
     font-family: "Manrope", Arial, sans-serif;
-    font-size: clamp(2.6rem, 4vw, 3.8rem);
+    font-size: clamp(2.6rem, 3.2vw, 3.2rem);
     line-height: 1;
 }
 
@@ -903,6 +938,12 @@ html[data-theme="dark"] .theme-prompt {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0;
     margin-top: 8rem;
+    border-top: 1px solid var(--line);
+}
+
+.more-work + .project-wide {
+    margin-top: 5rem;
+    padding-top: 5rem;
     border-top: 1px solid var(--line);
 }
 
@@ -1002,6 +1043,24 @@ html[data-theme="dark"] .theme-prompt {
     border: 1px solid rgba(255, 255, 255, 0.18);
     border-radius: var(--radius);
     background: rgba(255, 255, 255, 0.055);
+}
+
+.services-grid article:first-child {
+    background: var(--blue-soft);
+    color: var(--ink);
+}
+
+.services-grid article:first-child p,
+.services-grid article:first-child li {
+    color: var(--muted);
+}
+
+.services-grid article:first-child li {
+    border-bottom-color: var(--line);
+}
+
+.services-grid article:first-child .text-link {
+    color: var(--blue);
 }
 
 .services-grid article:nth-child(2) {

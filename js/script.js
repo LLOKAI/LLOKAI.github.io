@@ -78,7 +78,10 @@ const queueProgress = () => {
     window.requestAnimationFrame(updateProgress);
 };
 
-const sections = [...document.querySelectorAll("main section[id]")];
+const sectionOrder = ["home", "services", "projects", "website-examples", "about", "contact"];
+const sections = [...document.querySelectorAll("main section[id]")].sort(
+    (a, b) => sectionOrder.indexOf(a.id) - sectionOrder.indexOf(b.id)
+);
 const updateActiveLink = () => {
     const marker = window.innerHeight * 0.34;
     const current = [...sections].reverse().find((section) => {
